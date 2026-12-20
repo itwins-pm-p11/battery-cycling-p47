@@ -35,7 +35,7 @@ C2. Plot or read the CE of cycle 1 for the four cells. Why is it lower than in l
 
 C3. Does any cycle of any cell have a CE above 100 %? If so, which? Give two explanations that could produce this in a real experiment, and say whether it matters for the decision in Part E.
 
-C4. For `LFP-03` and for `LFP-01`, over the C/2 block (cycles 22 to 61), compute (a) the mean charge lost per cycle, meaning charge capacity minus discharge capacity in mAh/g, and (b) the capacity lost per cycle, meaning the slope of discharge capacity against cycle number. Which is larger, and by what factor? In a lithium-metal half cell, where could the charge that does not come back go? Do not read a mechanism into the ratio of (a) to (b): the generator that wrote this file did not link them.
+C4. For each of the four cells, over the C/2 block (cycles 22 to 61), compute (a) the mean charge lost per cycle, meaning charge capacity minus discharge capacity in mAh/g, and (b) the capacity lost per cycle, meaning the slope of discharge capacity against cycle number. Give a small table. For each cell, which of (a) and (b) is larger, and by what factor? In a lithium-metal half cell, where could the charge that does not come back go? Do not read a mechanism into the ratio of (a) to (b) without further evidence: the two numbers measure different things.
 
 ## Part D. Rate capability
 
