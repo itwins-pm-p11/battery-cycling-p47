@@ -1,0 +1,30 @@
+{
+ "n_train": 41,
+ "source": "results_34613/severson_cells.json (labels/splits identical to results_v2_34615)",
+ "geometric_mean_baseline_10^mean(log10 life)": {
+  "prediction_cycles": 622.2571530168242,
+  "primary_test": {
+   "n": 43,
+   "mean_abs_percent_error": 34.997955036214364,
+   "rmse_cycles": 400.73837817574105
+  },
+  "secondary_test": {
+   "n": 40,
+   "mean_abs_percent_error": 36.05389446106725,
+   "rmse_cycles": 510.6283880219334
+  }
+ },
+ "arithmetic_mean_baseline_mean(life)": {
+  "prediction_cycles": 673.7560975609756,
+  "primary_test": {
+   "n": 43,
+   "mean_abs_percent_error": 39.45825103417643,
+   "rmse_cycles": 392.7853297952372
+  },
+  "secondary_test": {
+   "n": 40,
+   "mean_abs_percent_error": 31.226070887390307,
+   "rmse_cycles": 470.3093063450278
+  }
+ }
+}

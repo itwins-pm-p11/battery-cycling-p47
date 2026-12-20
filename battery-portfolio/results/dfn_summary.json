@@ -1,0 +1,99 @@
+{
+  "pybamm_version": "26.12.1.0",
+  "parameter_set": "Chen2020",
+  "model": "DFN (default options)",
+  "temperature_C": 25.0,
+  "settings": {
+    "model": "pybamm.lithium_ion.DFN() with default options (unchanged)",
+    "parameter_set": "Chen2020 (pybamm.ParameterValues('Chen2020'))",
+    "changed_from_default": [
+      "Initial state of charge: sim.solve(initial_soc=1.0) i.e. start fully charged (PyBaMM default initial concentrations are not used)",
+      "Drive cycle: pybamm.Experiment(['Discharge at <rate> until 2.5 V']) instead of the default 1 h 1C discharge; 2.5 V = Chen2020 'Lower voltage cut-off [V]' (not edited)",
+      "Output sampling: period='10 seconds' for C/10 .. 1C and '2 seconds' for 2C (only affects how many points are stored; solver tolerances are unchanged)"
+    ],
+    "NOT changed (checked in code)": [
+      "Thermal option stays 'isothermal'; 'Ambient temperature [K]' = 298.15 already equals 25 degC in Chen2020",
+      "Mesh / var_pts, solver (CasadiSolver default), tolerances, SEI/plating/lithium-plating options: all default"
+    ]
+  },
+  "capacities_Ah": {
+    "C/10": 5.1341672131853064,
+    "C/2": 5.069032763072813,
+    "1C": 4.991692069094449,
+    "2C": 4.784054640997269
+  },
+  "tolerance": {
+    "rmse_V": 0.03,
+    "max_abs_V": 0.1,
+    "cap_rel": 0.05
+  },
+  "comparison_1C": {
+    "02": {
+      "rmse_V": 0.059156986174892796,
+      "max_abs_V": 0.16762650383748579,
+      "mean_bias_V": 0.05485560432128455,
+      "q_at_max_err_Ah": 4.92974,
+      "cap_exp_Ah": 4.92974,
+      "cap_model_Ah": 4.991692069094449,
+      "cap_rel_err": 0.012567005378468046,
+      "Tcell_mean_C": 37.84156590909091,
+      "Tcell_max_C": 43.5895,
+      "Tchamber_mean_C": 27.316642045454547,
+      "v_err_by_region": {
+        "0.1-0.5 Ah": 0.03657291186213454,
+        "0.5-3.5 Ah": 0.05360493565751886,
+        "3.5-4.5 Ah": 0.06444407855831369,
+        "4.5-6.0 Ah": 0.09235419714908212
+      }
+    },
+    "03": {
+      "rmse_V": 0.052999551781604745,
+      "max_abs_V": 0.15623061654737347,
+      "mean_bias_V": 0.0480119218732243,
+      "q_at_max_err_Ah": 4.93471,
+      "cap_exp_Ah": 4.93471,
+      "cap_model_Ah": 4.991692069094449,
+      "cap_rel_err": 0.011547197118867961,
+      "Tcell_mean_C": 36.40386306818182,
+      "Tcell_max_C": 41.8621,
+      "Tchamber_mean_C": 27.312586363636363,
+      "v_err_by_region": {
+        "0.1-0.5 Ah": 0.028911638838439554,
+        "0.5-3.5 Ah": 0.04736982570609675,
+        "3.5-4.5 Ah": 0.05855938386046222,
+        "4.5-6.0 Ah": 0.08526156111627624
+      }
+    },
+    "04": {
+      "rmse_V": 0.0514160033808422,
+      "max_abs_V": 0.1643660510419651,
+      "mean_bias_V": 0.04652684298498013,
+      "q_at_max_err_Ah": 4.93121,
+      "cap_exp_Ah": 4.93121,
+      "cap_model_Ah": 4.991692069094449,
+      "cap_rel_err": 0.01226515786073778,
+      "Tcell_mean_C": 38.9469802259887,
+      "Tcell_max_C": 45.586,
+      "Tchamber_mean_C": 27.27853163841808,
+      "v_err_by_region": {
+        "0.1-0.5 Ah": 0.029074501685511622,
+        "0.5-3.5 Ah": 0.04587525403142065,
+        "3.5-4.5 Ah": 0.05571515187641643,
+        "4.5-6.0 Ah": 0.08449360068770194
+      }
+    }
+  },
+  "experiment_cell_to_cell_spread_V": 0.019400000000000084,
+  "verdict": {
+    "rmse": false,
+    "max": false,
+    "capacity": true,
+    "all": false
+  },
+  "thermal_diagnostic": {
+    "rmse_V_vs_cell02": 0.08852811676551468,
+    "max_abs_V_vs_cell02": 0.21372689703021575,
+    "model_Tmax_C": 47.37206460256806,
+    "cap_Ah": 5.005897464081462
+  }
+}

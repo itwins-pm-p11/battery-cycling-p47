@@ -1,0 +1,5 @@
+# Only for severson/ (the cycle-life pipeline). Versions used for the runs reported in the README (Python 3.12 on the cluster, 3.14 for the smoke test).
+numpy==2.5.5
+scipy==1.18.1
+h5py==3.16.0
+scikit-learn==1.10.0
