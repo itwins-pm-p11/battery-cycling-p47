@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# raw / downloaded data and run outputs are not committed
+battery-portfolio/data/
+battery-portfolio/severson/raw/
+battery-lab/student/outputs/
+battery-lab/student/lab_run.ipynb
+logs/
+*.mat

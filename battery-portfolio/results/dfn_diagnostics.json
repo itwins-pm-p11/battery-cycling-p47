@@ -1,0 +1,46 @@
+{
+  "C/10_25C_isothermal_vs_cell02": {
+    "rmse_mV": 81.67863730102933,
+    "mean_mV": 66.51631163958703,
+    "max_abs_mV": 418.4305151971128,
+    "Q_model": 5.1341672131853064,
+    "Q_meas": 4.99776,
+    "Tcell_mean_meas_C": 27.08710979381443
+  },
+  "C/2_25C_isothermal_vs_cell02": {
+    "rmse_mV": 80.79630905160364,
+    "mean_mV": 66.68416865542693,
+    "max_abs_mV": 373.27969253736893,
+    "Q_model": 5.069032763072813,
+    "Q_meas": 4.92397,
+    "Tcell_mean_meas_C": 30.85886037037037
+  },
+  "1C_25C_isothermal_vs_cell02": {
+    "rmse_mV": 59.619432025808884,
+    "mean_mV": 55.57603262782379,
+    "max_abs_mV": 167.62650383748579,
+    "Q_model": 4.991692069094449,
+    "Q_meas": 4.92974,
+    "Tcell_mean_meas_C": 38.69894233128835
+  },
+  "1C_model_isothermal_25C_vs_cell02": {
+    "rmse_mV": 59.619432025808884,
+    "mean_mV": 55.57603262782379,
+    "max_abs_mV": 167.62650383748579,
+    "Q_model": 4.991692069094449
+  },
+  "1C_model_isothermal_27.3C_vs_cell02": {
+    "rmse_mV": 64.18183309607986,
+    "mean_mV": 60.437362518702535,
+    "max_abs_mV": 173.02677411351698,
+    "Q_model": 4.9933405129916
+  },
+  "1C_model_isothermal_38C_vs_cell02": {
+    "rmse_mV": 83.55003023178813,
+    "mean_mV": 80.68492216765506,
+    "max_abs_mV": 196.8420010612566,
+    "Q_model": 5.0004492505602185
+  },
+  "V_at_half_capacity_1C_model": 3.519969215953404,
+  "V_at_half_capacity_1C_cell02": 3.4602719222462204
+}
